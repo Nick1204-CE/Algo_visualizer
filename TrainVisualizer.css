@@ -1,0 +1,145 @@
+/* ===== Container ===== */
+.visualizer-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #101820, #1b2735);
+  min-height: 100vh;
+  padding: 40px 20px;
+  color: #fff;
+  text-align: center;
+}
+
+/* ===== Title ===== */
+.main-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #f5c518;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+/* ===== Step Indicator ===== */
+.step-indicator {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid transparent;
+  border-radius: 20px;
+  padding: 22px 28px;
+  margin: 0 auto 40px auto;
+  max-width: 680px;
+  box-shadow: none;
+  background-image: linear-gradient(135deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02)),
+    linear-gradient(90deg, #f5c518, #ffd740);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  text-align: center;
+}
+
+.step-label {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-shadow: 0 0 10px rgba(245, 197, 24, 0.6);
+}
+
+.step-description {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+/* ===== Train Cards Layout ===== */
+.train-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+/* ===== Train Card ===== */
+.train-card {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  padding: 20px;
+  width: 260px;
+  transition: all 0.4s ease;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+}
+
+.train-card:hover {
+  transform: scale(1.05);
+}
+
+.train-name {
+  font-size: 1.6rem;
+  color: #f5c518;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.train-priority,
+.train-action {
+  font-size: 1.2rem;
+  margin: 8px 0;
+  color: #e0e0e0;
+}
+
+/* ===== Recommendation Colors ===== */
+.proceed {
+  border-color: #00c853;
+  background: rgba(0, 200, 83, 0.2);
+  color: #00e676;
+}
+
+.hold {
+  border-color: #ffb300;
+  background: rgba(255, 179, 0, 0.2);
+  color: #ffca28;
+}
+
+.divert {
+  border-color: #e53935;
+  background: rgba(229, 57, 53, 0.2);
+  color: #ff5252;
+}
+
+/* ===== Buttons Group ===== */
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* ===== Buttons – Brighter & Stronger ===== */
+.next-step-btn {
+  background: linear-gradient(135deg, #ffcc00, #ff8800);
+  color: #101820;
+  padding: 15px 50px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 40px;        /* more pill-like */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(255, 200, 0, 0.7), 0 0 30px rgba(255, 140, 0, 0.4);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.next-step-btn:hover:not(:disabled) {
+  transform: scale(1.1);
+  background: linear-gradient(135deg, #ffdd33, #ff9900);
+  box-shadow: 0 0 20px rgba(255, 210, 0, 0.9), 0 0 40px rgba(255, 150, 0, 0.6);
+}
+
+.next-step-btn:disabled {
+  background: #666;
+  color: #ccc;
+  cursor: not-allowed;
+  box-shadow: none;
+}
